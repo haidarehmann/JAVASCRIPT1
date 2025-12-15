@@ -1,4 +1,4 @@
- let age = 25;
+ let age = 28;
  let category;
 if (age <= 13) {
    category = 'Child';

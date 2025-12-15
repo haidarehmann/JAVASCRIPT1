@@ -1,4 +1,4 @@
-let year = 2020;
+let year = 2021;
 
 if(year % 400 === 0){
     console.log("Leap year");
