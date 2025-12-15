@@ -1,6 +1,6 @@
 let Truthy = true;
 let hello = false;
-let a = Truthy;
+let  b= Truthy;
 let value;
 if(Truthy|| hello){
     value = 'Truthy'

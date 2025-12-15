@@ -1,5 +1,5 @@
 let storedusername = "admin" ;
-let storedpassword = "1234567";
+let storedpassword = "123456789";
 
 let inputusername = prompt("Enter a username");
 let inputpassword = prompt("Enter a password");

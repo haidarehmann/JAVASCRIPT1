@@ -4,4 +4,5 @@ let b = 2;
 a * b;
  console.log("a*b =" , a*b);
  console.log("a/b =" , a/b);
+ console.log("a+b =" ,a+b);
  

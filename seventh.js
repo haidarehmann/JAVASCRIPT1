@@ -1,8 +1,8 @@
-let negative = -5;
+let negative = -10;
 let zero = 0;
-let positive = 12;
+let positive = 21
 let num = positive ;
-if(num < -5){
+if(num < -10){
     console.log("The number is negative");
 }
 else if(num === 0){

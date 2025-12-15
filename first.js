@@ -1,4 +1,4 @@
-let score = 86;
+let score = 83;
 let grade;
 if(score >= 90 && score <= 100){
     grade='A'
